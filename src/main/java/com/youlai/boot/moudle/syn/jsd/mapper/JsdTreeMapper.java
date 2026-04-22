@@ -1,0 +1,9 @@
+package com.youlai.boot.moudle.syn.jsd.mapper;
+
+import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.youlai.boot.moudle.syn.jsd.model.entity.JsdTree;
+import org.apache.ibatis.annotations.Mapper;
+
+@Mapper
+public interface JsdTreeMapper extends BaseMapper<JsdTree> {
+}

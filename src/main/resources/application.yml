@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: youlai-boot
+  profiles:
+    active: nsfz1
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 500MB
+      file-size-threshold: 10MB
+#project:
+#  version: @project.version@
+
+mybatis-plus:
+  global-config:
+    db-config:
+      column-format: "`%s`"
+
+
+
